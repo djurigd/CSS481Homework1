@@ -18,3 +18,7 @@ h3
 h4
 audio
 source
+video
+iframe
+sup
+sub
