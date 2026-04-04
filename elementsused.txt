@@ -22,3 +22,11 @@ video
 iframe
 sup
 sub
+table
+thead
+tr
+th
+tbody
+td
+tfoot
+footer
